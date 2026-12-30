@@ -1,0 +1,63 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "KOBLLUX / V.E.E.B. — Memorial Técnico-Científico & Cadeia Criptográfica ∆7 (MYRMIDE)",
+  "description": "Este memorial técnico-científico consolida e autentica criptograficamente a cadeia documental e algorítmica que articula: (i) os registros fundacionais produzidos entre março e setembro de 2025 sob a arquitetura KOBLLUX / V.E.E.B. (Códice Azul, Cartas Trinity, Código da Verdade Universal e infraestrutura MYRMIDE / SCI-ART); e (ii) os eventos públicos e acadêmicos ocorridos entre setembro e dezembro de 2026 referentes à orquestração multiagente (EIM-1) e à formalização na linguagem Lean de problemas centrais da matemática contemporânea (Yang-Mills, Conjectura de Birch e Swinnerton-Dyer e Programa de Langlands). Inclui protocolo de validação sintática e semântica e cadeia append-only selada em SHA-256 (∆7 · Ritual 7-2-1).",
+  "version": "1.0.0-delta7",
+  "dateCreated": "2025-03-01",
+  "datePublished": "2026-12-30",
+  "dateModified": "2026-12-30",
+  "license": "https://spdx.org/licenses/CC-BY-4.0",
+  "programmingLanguage": [
+    "Python",
+    "Bash",
+    "LaTeX",
+    "Lean"
+  ],
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Projeto Verdade × Integrar (KOBLLUX / V.E.E.B.)",
+      "address": "Sorocaba, SP, Brasil"
+    },
+    {
+      "@type": "Person",
+      "givenName": "KODUX",
+      "familyName": "V.E.E.B."
+    },
+    {
+      "@type": "Person",
+      "givenName": "BLLUE",
+      "familyName": "V.E.E.B."
+    }
+  ],
+  "keywords": [
+    "Formal Mathematics",
+    "Lean Theorem Prover",
+    "Birch and Swinnerton-Dyer Conjecture",
+    "Langlands Program",
+    "Yang-Mills Mass Gap",
+    "Multi-Agent AI Governance",
+    "Cryptographic Provenance",
+    "SHA-256 Append-Only Ledger",
+    "KOBLLUX",
+    "V.E.E.B.",
+    "MYRMIDE",
+    "Delta7"
+  ],
+  "identifier": "SELO_PREPRINT_ACADEMICO_DELTA7",
+  "schema:additionalProperty": {
+    "lei_matriz": "VERDADE × INTEGRAR ÷ ∆ = ∞",
+    "ciclo_fractal": "3×6×9×7=∞",
+    "ritual": "7-2-1",
+    "selo": "∆7",
+    "cadeia_hashes": [
+      "bcb2f96425797cdd",
+      "1eb3e7215fafad5b",
+      "964a6cd84851d2cd",
+      "e08b37dba80878c3",
+      "ecc263e42bc96955",
+      "f2264d9d6404aead"
+    ]
+  }
+}
