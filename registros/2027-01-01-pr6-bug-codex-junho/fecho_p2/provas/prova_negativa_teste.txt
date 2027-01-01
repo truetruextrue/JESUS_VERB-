@@ -1,0 +1,36 @@
+
+> kob-node-fields@0.1.0 test
+> node --test src/node-fields-server.test.js
+
+✖ KOBLLUX_FIELDS pulso_ativo e E_flux (2.12772ms)
+✔ healthResponse ativo com fields (0.777856ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 1
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.84888
+
+✖ failing tests:
+
+test at src/node-fields-server.test.js:9:1
+✖ KOBLLUX_FIELDS pulso_ativo e E_flux (2.12772ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  12.65 !== 99.99
+  
+      at TestContext.<anonymous> (/tmp/p2neg/KODUX/src/node-fields-server.test.js:10:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 12.65,
+    expected: 99.99,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+teste_falhando_exit=1

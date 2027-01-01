@@ -1,0 +1,4 @@
+[LUMINE] OK: KODUX/package.json
+Expecting value: line 1 column 14 (char 13)
+[LUMINE] FAIL: state/VERBUM_CODEX_KBLX_KxaT_INTEGRATION.json
+json_invalido_exit=1
